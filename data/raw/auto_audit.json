@@ -2,11 +2,11 @@
   {
     "venue": "Stiftskeller",
     "website": "https://www.stiftskeller.eu/",
-    "checked": "2026-11-23T16:05:05+00:00",
+    "checked": "2026-11-30T17:01:34+00:00",
     "http": 200,
     "final_url": "https://www.stiftskeller.eu/",
     "title": "Restaurant Bierlokal in Innsbruck - Altstadt - Stiftskeller: Stiftskeller Innsbruck",
-    "chars": 3446,
+    "chars": 3334,
     "site_status": "live",
     "site_languages": [
       "de",
@@ -40,13 +40,13 @@
       {
         "url": "https://www.stiftskeller.eu/fileadmin/user_upload/dokumente/stiftskeller-innsbruck-wochenkarte.pdf",
         "http": 200,
-        "bytes": 398795,
+        "bytes": 391048,
         "kind": "pdf",
         "pages": 1,
         "status": "ok",
-        "chars": 2302,
+        "chars": 1966,
         "languages": {
-          "de": 29
+          "de": 24
         },
         "allergens": false
       }
@@ -55,7 +55,7 @@
   {
     "venue": "Weisses Rössl",
     "website": "https://www.roessl.at/",
-    "checked": "2026-11-23T16:05:13+00:00",
+    "checked": "2026-11-30T17:01:41+00:00",
     "http": 200,
     "final_url": "https://www.roessl.at/",
     "title": "Innsbruck Boutiquehotel Weisses Rössl im Altstadt Zentrum",
@@ -77,7 +77,7 @@
   {
     "venue": "Gasthaus Goldenes Dachl",
     "website": "https://www.goldenesdachl.com/",
-    "checked": "2026-11-23T16:05:15+00:00",
+    "checked": "2026-11-30T17:01:45+00:00",
     "http": 200,
     "final_url": "https://www.goldenesdachl.com/",
     "title": "Gasthaus Goldenes Dachl | Einkehren und genieÃen",
@@ -99,7 +99,7 @@
         "kind": "pdf",
         "pages": 13,
         "status": "ok",
-        "chars": 12377,
+        "chars": 12376,
         "languages": {
           "de": 127
         },
@@ -126,11 +126,11 @@
   {
     "venue": "Goldener Adler",
     "website": "https://www.goldeneradler.com/",
-    "checked": "2026-11-23T16:05:20+00:00",
+    "checked": "2026-11-30T17:01:51+00:00",
     "http": 200,
     "final_url": "https://www.goldeneradler.com/",
     "title": "Restaurant Goldener Adler Innsbruck Altstadt",
-    "chars": 17654,
+    "chars": 17302,
     "site_status": "live",
     "site_languages": [
       "de",
@@ -151,7 +151,7 @@
       {
         "url": "https://www.goldeneradler.com/aktuelles/martini-gansl-essen/",
         "http": 200,
-        "bytes": 1029585,
+        "bytes": 1027671,
         "kind": "html",
         "status": "ok",
         "chars": 2305,
@@ -162,16 +162,23 @@
       },
       {
         "url": "https://www.goldeneradler.com/wp-content/uploads/restaurant-goldener-adler-innsbruck-nachmittagskarte.pdf",
-        "http": 404,
-        "bytes": 111582,
-        "status": "broken"
+        "http": 200,
+        "bytes": 213048,
+        "kind": "pdf",
+        "pages": 3,
+        "status": "ok",
+        "chars": 2807,
+        "languages": {
+          "de": 22
+        },
+        "allergens": false
       }
     ]
   },
   {
     "venue": "Lichtblick",
     "website": "https://www.restaurant-lichtblick.at/",
-    "checked": "2026-11-23T16:05:34+00:00",
+    "checked": "2026-11-30T17:01:56+00:00",
     "http": 200,
     "final_url": "https://www.restaurant-lichtblick.at/",
     "title": "Lichtblick – Cafe Restaurant Terrasse",
@@ -201,11 +208,11 @@
       {
         "url": "https://www.restaurant-lichtblick.at/tageskarte",
         "http": 200,
-        "bytes": 93946,
+        "bytes": 95642,
         "kind": "pdf",
         "pages": 1,
         "status": "ok",
-        "chars": 1235,
+        "chars": 1202,
         "languages": {
           "de": 13
         },
@@ -248,7 +255,7 @@
   {
     "venue": "Strudel-Café Kröll",
     "website": "https://strudel-cafe.at/",
-    "checked": "2026-11-23T16:05:43+00:00",
+    "checked": "2026-11-30T17:02:06+00:00",
     "http": 200,
     "final_url": "https://strudel-cafe.at/",
     "title": "Strudel-Café Kröll in der Altstadt von Innsbruck",
@@ -292,7 +299,7 @@
   {
     "venue": "Fischerhäusl",
     "website": "https://www.fischerhaeusl.com/",
-    "checked": "2026-11-23T16:05:49+00:00",
+    "checked": "2026-11-30T17:02:13+00:00",
     "http": 200,
     "final_url": "https://www.fischerhaeusl.com/",
     "title": "Fischerhäusl Innsbruck | best local food | Innsbruck, Österreich",
@@ -312,17 +319,17 @@
       {
         "url": "https://www.fischerhaeusl.com/menus-1",
         "http": 200,
-        "bytes": 1243693,
+        "bytes": 1243890,
         "kind": "html",
         "status": "ok",
-        "chars": 767,
+        "chars": 722,
         "languages": {},
         "allergens": false
       },
       {
         "url": "https://www.fischerhaeusl.com/gift-card",
         "http": 200,
-        "bytes": 1386529,
+        "bytes": 1386721,
         "kind": "html",
         "status": "ok",
         "chars": 602,
@@ -334,7 +341,7 @@
   {
     "venue": "Café Katzung",
     "website": "https://www.cafe-katzung.at/",
-    "checked": "2026-11-23T16:05:53+00:00",
+    "checked": "2026-11-30T17:02:16+00:00",
     "http": 200,
     "final_url": "https://www.cafe-katzung.at/",
     "title": "Café & Konditorei Katzung | Altstadt Innsbruck | Cafe & Konditorei Katzung",
@@ -355,7 +362,7 @@
   {
     "venue": "Löwenhaus",
     "website": "https://www.loewenhaus.at/",
-    "checked": "2026-11-23T16:05:54+00:00",
+    "checked": "2026-11-30T17:02:18+00:00",
     "http": 200,
     "final_url": "https://www.loewenhaus.at/",
     "title": "Restaurant Innsbruck - Löwenhaus - Startseite",
@@ -426,13 +433,13 @@
   {
     "venue": "Café Munding",
     "website": "https://www.munding.at/",
-    "checked": "2026-11-23T16:05:58+00:00",
+    "checked": "2026-11-30T17:02:22+00:00",
     "site_status": "unreachable"
   },
   {
     "venue": "Café Valier",
     "website": "https://www.konditorei-innsbruck.at/",
-    "checked": "2026-11-23T16:06:19+00:00",
+    "checked": "2026-11-30T17:02:43+00:00",
     "http": 200,
     "final_url": "https://www.konditorei-innsbruck.at/",
     "title": "Cafe-Konditorei Valier - Konditorei mit Genuss in Innsbruck",
@@ -451,7 +458,7 @@
   {
     "venue": "Ottoburg",
     "website": "https://www.ottoburg.at/",
-    "checked": "2026-11-23T16:06:21+00:00",
+    "checked": "2026-11-30T17:02:45+00:00",
     "http": 200,
     "final_url": "https://www.ottoburg.at/under-construction.html",
     "title": "Ottoburg Innsbruck",
@@ -470,7 +477,7 @@
   {
     "venue": "Cammerlander",
     "website": "http://www.cammerlander.at/",
-    "checked": "2026-11-23T16:06:26+00:00",
+    "checked": "2026-11-30T17:02:56+00:00",
     "http": 200,
     "final_url": "http://www.cammerlander.at/",
     "title": "Webspace nicht gefunden!",
@@ -485,13 +492,13 @@
   {
     "venue": "Gasthaus Anich",
     "website": "",
-    "checked": "2026-11-23T16:06:27+00:00",
+    "checked": "2026-11-30T17:02:58+00:00",
     "site_status": "none"
   },
   {
     "venue": "Die Wilderin",
     "website": "https://www.diewilderin.at/",
-    "checked": "2026-11-23T16:06:27+00:00",
+    "checked": "2026-11-30T17:02:58+00:00",
     "http": 200,
     "final_url": "https://www.diewilderin.at/",
     "title": "Unser Zugang zur alpinen Kulinarik",
@@ -525,7 +532,7 @@
   {
     "venue": "Café Central",
     "website": "https://www.hotel-cafe-central.at/",
-    "checked": "2026-11-23T16:06:30+00:00",
+    "checked": "2026-11-30T17:03:01+00:00",
     "http": 200,
     "final_url": "https://www.hotel-cafe-central.at/",
     "title": "HOME - Hotel Café Central Innsbruck",
@@ -558,24 +565,24 @@
       {
         "url": "https://www.hotel-cafe-central.at/central-tageskarte/",
         "http": 200,
-        "bytes": 92842,
+        "bytes": 92888,
         "kind": "html",
         "status": "ok",
-        "chars": 1925,
+        "chars": 1965,
         "languages": {
-          "de": 17
+          "de": 18
         },
         "allergens": false
       },
       {
         "url": "https://www.hotel-cafe-central.at/central-speisekarte/",
         "http": 200,
-        "bytes": 92842,
+        "bytes": 92888,
         "kind": "html",
         "status": "ok",
-        "chars": 1925,
+        "chars": 1965,
         "languages": {
-          "de": 17
+          "de": 18
         },
         "allergens": false
       }
@@ -584,7 +591,7 @@
   {
     "venue": "Himal",
     "website": "https://www.himal.at/",
-    "checked": "2026-11-23T16:06:37+00:00",
+    "checked": "2026-11-30T17:03:09+00:00",
     "http": 200,
     "final_url": "https://himal.at/",
     "title": "HIMAL – Nepali Restaurant Innsbruck",
@@ -604,7 +611,7 @@
   {
     "venue": "Ludwig",
     "website": "https://www.ludwig-burger.at/",
-    "checked": "2026-11-23T16:06:40+00:00",
+    "checked": "2026-11-30T17:03:12+00:00",
     "http": 200,
     "final_url": "https://www.ludwig-burger.at/",
     "title": "Ludwig - True Burger Love | Innsbruck | Salzburg | SCS Vösendorf",
@@ -630,7 +637,7 @@
         "kind": "pdf",
         "pages": 6,
         "status": "ok",
-        "chars": 17210,
+        "chars": 17205,
         "languages": {
           "de": 35,
           "en": 69,
@@ -645,7 +652,7 @@
         "kind": "pdf",
         "pages": 3,
         "status": "ok",
-        "chars": 8530,
+        "chars": 8527,
         "languages": {
           "de": 34,
           "en": 8,
@@ -660,7 +667,7 @@
         "kind": "pdf",
         "pages": 3,
         "status": "ok",
-        "chars": 8679,
+        "chars": 8677,
         "languages": {
           "en": 61
         },
@@ -671,7 +678,7 @@
   {
     "venue": "Café Bar Moustache",
     "website": "https://www.cafe-moustache.at/",
-    "checked": "2026-11-23T16:06:48+00:00",
+    "checked": "2026-11-30T17:03:24+00:00",
     "http": 200,
     "final_url": "https://www.cafe-moustache.at/",
     "title": "Cafe - Bar Moustache",
@@ -733,7 +740,7 @@
   {
     "venue": "Oniriq",
     "website": "https://www.oniriq.at/",
-    "checked": "2026-11-23T16:06:57+00:00",
+    "checked": "2026-11-30T17:03:38+00:00",
     "http": 200,
     "final_url": "https://www.oniriq.at/",
     "title": "ONIRIQ Gourmetrestaurant | 4 HAUBENRESTAURANT | INNSBRUCK",
@@ -752,7 +759,7 @@
       {
         "url": "https://www.oniriq.at/menü",
         "http": 200,
-        "bytes": 600610,
+        "bytes": 602378,
         "kind": "html",
         "status": "ok",
         "chars": 806,
@@ -764,7 +771,7 @@
   {
     "venue": "360 Grad",
     "website": "https://www.360-grad.at/",
-    "checked": "2026-11-23T16:06:59+00:00",
+    "checked": "2026-11-30T17:03:40+00:00",
     "http": 200,
     "final_url": "https://www.360-grad.at/",
     "title": "360 Grad – Cafe Weinbar Lounge",
@@ -796,16 +803,16 @@
   {
     "venue": "Weinhaus Happ",
     "website": "https://www.weinhaus-happ.at/",
-    "checked": "2026-11-23T16:07:04+00:00",
+    "checked": "2026-11-30T17:03:46+00:00",
     "http": 200,
     "final_url": "https://weinonaut.at/weinhaus-happ-innsbruck/",
     "title": "Weinhaus Happ Innsbruck: Geschichte & heutiger Status",
-    "chars": 18856,
+    "chars": 18667,
     "site_status": "live",
     "site_languages": [
       "de",
       "es",
-      "fr"
+      "it"
     ],
     "booking_signals": [
       "reserv",
@@ -818,11 +825,11 @@
   {
     "venue": "Due Sicilie",
     "website": "https://www.duesicilie.at/",
-    "checked": "2026-11-23T16:07:06+00:00",
+    "checked": "2026-11-30T17:03:49+00:00",
     "http": 403,
     "final_url": "http://innspizzerie.at/",
     "title": "Attention Required! | Cloudflare",
-    "chars": 760,
+    "chars": 757,
     "site_status": "error",
     "site_languages": [
       "en"
